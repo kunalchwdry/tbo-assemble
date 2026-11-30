@@ -1,19 +1,19 @@
 {
   "capacity": 104,
   "lastRun": {
-    "startedAt": "2026-11-23T19:16:27Z",
+    "startedAt": "2026-11-30T20:17:28Z",
     "statuses": {
       "BLR-DEL": "stale-or-missing",
-      "BOM-DEL": "source-error",
-      "DEL-BLR": "source-error",
+      "BOM-DEL": "stale-or-missing",
+      "DEL-BLR": "too-close-to-target",
       "DEL-BOM": "stale-or-missing",
-      "DEL-PNQ": "source-error",
-      "PNQ-DEL": "source-error"
+      "DEL-PNQ": "stale-or-missing",
+      "PNQ-DEL": "stale-or-missing"
     }
   },
   "routes": {
     "BLR-DEL": {
-      "captureCount": 3,
+      "captureCount": 4,
       "comparison": {
         "count": 0,
         "mae": {
@@ -29,59 +29,13 @@
       "lastCapture": {
         "forecastStatus": "stale-or-missing",
         "latestUsableMonth": "2026-09",
-        "recordedAt": "2026-11-23T19:16:42Z",
+        "recordedAt": "2026-11-30T20:17:43Z",
         "rowsSha256": "751a189c227c796e3367152d3cb4df4f5b421a20bc752ba3af341b38097341f3",
         "sourceManifestSha256": "08428d1a80e74586e07b229dac922cb9d886cf6609230950ffc1f7dd1fbd1e3f",
-        "sourceRetrievedAt": "2026-11-23T19:16:39.647Z"
+        "sourceRetrievedAt": "2026-11-30T20:17:41.489Z"
       }
     },
     "BOM-DEL": {
-      "captureCount": 2,
-      "comparison": {
-        "count": 0,
-        "mae": {
-          "last-observed": null,
-          "last-year": null,
-          "seasonal-auto-ets": null,
-          "selectedPolicy": null,
-          "ses-optimized": null
-        },
-        "pending": 0,
-        "scores": []
-      },
-      "lastCapture": {
-        "forecastStatus": "stale-or-missing",
-        "latestUsableMonth": "2026-09",
-        "recordedAt": "2026-11-16T17:04:50Z",
-        "rowsSha256": "23e7c88f771cc5a61ea592ee4ed1453d598ca6d67ac0a7d712587fff105152d4",
-        "sourceManifestSha256": "08428d1a80e74586e07b229dac922cb9d886cf6609230950ffc1f7dd1fbd1e3f",
-        "sourceRetrievedAt": "2026-11-15T13:55:07.037Z"
-      }
-    },
-    "DEL-BLR": {
-      "captureCount": 2,
-      "comparison": {
-        "count": 0,
-        "mae": {
-          "last-observed": null,
-          "last-year": null,
-          "seasonal-auto-ets": null,
-          "selectedPolicy": null,
-          "ses-optimized": null
-        },
-        "pending": 0,
-        "scores": []
-      },
-      "lastCapture": {
-        "forecastStatus": "stale-or-missing",
-        "latestUsableMonth": "2026-09",
-        "recordedAt": "2026-11-16T17:04:53Z",
-        "rowsSha256": "689d4878af09e4b3045230dfc68bc65c5ac7789b96282aff3771fd48460ad68b",
-        "sourceManifestSha256": "08428d1a80e74586e07b229dac922cb9d886cf6609230950ffc1f7dd1fbd1e3f",
-        "sourceRetrievedAt": "2026-11-15T13:55:11.384Z"
-      }
-    },
-    "DEL-BOM": {
       "captureCount": 3,
       "comparison": {
         "count": 0,
@@ -98,14 +52,60 @@
       "lastCapture": {
         "forecastStatus": "stale-or-missing",
         "latestUsableMonth": "2026-09",
-        "recordedAt": "2026-11-23T19:16:37Z",
+        "recordedAt": "2026-11-30T20:17:33Z",
+        "rowsSha256": "23e7c88f771cc5a61ea592ee4ed1453d598ca6d67ac0a7d712587fff105152d4",
+        "sourceManifestSha256": "08428d1a80e74586e07b229dac922cb9d886cf6609230950ffc1f7dd1fbd1e3f",
+        "sourceRetrievedAt": "2026-11-30T20:17:30.384Z"
+      }
+    },
+    "DEL-BLR": {
+      "captureCount": 3,
+      "comparison": {
+        "count": 0,
+        "mae": {
+          "last-observed": null,
+          "last-year": null,
+          "seasonal-auto-ets": null,
+          "selectedPolicy": null,
+          "ses-optimized": null
+        },
+        "pending": 0,
+        "scores": []
+      },
+      "lastCapture": {
+        "forecastStatus": "too-close-to-target",
+        "latestUsableMonth": "2026-10",
+        "recordedAt": "2026-11-30T20:17:46Z",
+        "rowsSha256": "6de37b5738b3335234bc46f87cd9f55fa6df6737d92625c82bdb9b8383366e72",
+        "sourceManifestSha256": "6d8c3302a56f2796932debebdeee91c040c197a482ce2f5cfd3fce9dddbd245b",
+        "sourceRetrievedAt": "2026-11-30T20:17:43.704Z"
+      }
+    },
+    "DEL-BOM": {
+      "captureCount": 4,
+      "comparison": {
+        "count": 0,
+        "mae": {
+          "last-observed": null,
+          "last-year": null,
+          "seasonal-auto-ets": null,
+          "selectedPolicy": null,
+          "ses-optimized": null
+        },
+        "pending": 0,
+        "scores": []
+      },
+      "lastCapture": {
+        "forecastStatus": "stale-or-missing",
+        "latestUsableMonth": "2026-09",
+        "recordedAt": "2026-11-30T20:17:36Z",
         "rowsSha256": "d99d64cf5147c23d102187b8353c087e56745f946d21065e074d8cb34e222e79",
         "sourceManifestSha256": "08428d1a80e74586e07b229dac922cb9d886cf6609230950ffc1f7dd1fbd1e3f",
-        "sourceRetrievedAt": "2026-11-23T19:16:29.137Z"
+        "sourceRetrievedAt": "2026-11-30T20:17:33.840Z"
       }
     },
     "DEL-PNQ": {
-      "captureCount": 2,
+      "captureCount": 3,
       "comparison": {
         "count": 0,
         "mae": {
@@ -121,14 +121,14 @@
       "lastCapture": {
         "forecastStatus": "stale-or-missing",
         "latestUsableMonth": "2026-09",
-        "recordedAt": "2026-11-16T17:04:51Z",
+        "recordedAt": "2026-11-30T20:17:39Z",
         "rowsSha256": "69f97c1446d301c674cf67ed91555123dc5fefd7c9d3bc6fc287ad91a1275c1f",
         "sourceManifestSha256": "08428d1a80e74586e07b229dac922cb9d886cf6609230950ffc1f7dd1fbd1e3f",
-        "sourceRetrievedAt": "2026-11-15T13:54:59.143Z"
+        "sourceRetrievedAt": "2026-11-30T20:17:36.995Z"
       }
     },
     "PNQ-DEL": {
-      "captureCount": 2,
+      "captureCount": 3,
       "comparison": {
         "count": 0,
         "mae": {
@@ -144,10 +144,10 @@
       "lastCapture": {
         "forecastStatus": "stale-or-missing",
         "latestUsableMonth": "2026-09",
-        "recordedAt": "2026-11-16T17:04:52Z",
+        "recordedAt": "2026-11-30T20:17:41Z",
         "rowsSha256": "57194fb356665b14efc70fd33508b0025a13d4f33258f95260fc7dfcfe2ed3da",
         "sourceManifestSha256": "08428d1a80e74586e07b229dac922cb9d886cf6609230950ffc1f7dd1fbd1e3f",
-        "sourceRetrievedAt": "2026-11-15T13:55:01.614Z"
+        "sourceRetrievedAt": "2026-11-30T20:17:39.385Z"
       }
     }
   },
