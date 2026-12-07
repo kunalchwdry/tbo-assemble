@@ -1,14 +1,14 @@
 {
   "capacity": 104,
   "lastRun": {
-    "startedAt": "2026-11-30T20:17:28Z",
+    "startedAt": "2026-12-07T20:49:05Z",
     "statuses": {
-      "BLR-DEL": "stale-or-missing",
-      "BOM-DEL": "stale-or-missing",
-      "DEL-BLR": "too-close-to-target",
-      "DEL-BOM": "stale-or-missing",
-      "DEL-PNQ": "stale-or-missing",
-      "PNQ-DEL": "stale-or-missing"
+      "BLR-DEL": "source-error",
+      "BOM-DEL": "source-error",
+      "DEL-BLR": "source-error",
+      "DEL-BOM": "source-error",
+      "DEL-PNQ": "source-error",
+      "PNQ-DEL": "source-error"
     }
   },
   "routes": {
