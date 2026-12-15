@@ -1,19 +1,19 @@
 {
   "capacity": 104,
   "lastRun": {
-    "startedAt": "2026-12-07T20:49:05Z",
+    "startedAt": "2026-12-15T03:42:02Z",
     "statuses": {
-      "BLR-DEL": "source-error",
-      "BOM-DEL": "source-error",
-      "DEL-BLR": "source-error",
-      "DEL-BOM": "source-error",
-      "DEL-PNQ": "source-error",
-      "PNQ-DEL": "source-error"
+      "BLR-DEL": "stale-or-missing",
+      "BOM-DEL": "stale-or-missing",
+      "DEL-BLR": "stale-or-missing",
+      "DEL-BOM": "stale-or-missing",
+      "DEL-PNQ": "stale-or-missing",
+      "PNQ-DEL": "stale-or-missing"
     }
   },
   "routes": {
     "BLR-DEL": {
-      "captureCount": 4,
+      "captureCount": 5,
       "comparison": {
         "count": 0,
         "mae": {
@@ -28,60 +28,14 @@
       },
       "lastCapture": {
         "forecastStatus": "stale-or-missing",
-        "latestUsableMonth": "2026-09",
-        "recordedAt": "2026-11-30T20:17:43Z",
-        "rowsSha256": "751a189c227c796e3367152d3cb4df4f5b421a20bc752ba3af341b38097341f3",
-        "sourceManifestSha256": "08428d1a80e74586e07b229dac922cb9d886cf6609230950ffc1f7dd1fbd1e3f",
-        "sourceRetrievedAt": "2026-11-30T20:17:41.489Z"
+        "latestUsableMonth": "2026-10",
+        "recordedAt": "2026-12-15T03:42:13Z",
+        "rowsSha256": "cbd001db8d0ce7cc04515551dff937bdbc9f59b958ca81483de2195e05ee302c",
+        "sourceManifestSha256": "ee5c345327c10b369c48e9d1813ef709840318d6b8b3705760627b5ae0c74aa9",
+        "sourceRetrievedAt": "2026-12-15T03:42:11.959Z"
       }
     },
     "BOM-DEL": {
-      "captureCount": 3,
-      "comparison": {
-        "count": 0,
-        "mae": {
-          "last-observed": null,
-          "last-year": null,
-          "seasonal-auto-ets": null,
-          "selectedPolicy": null,
-          "ses-optimized": null
-        },
-        "pending": 0,
-        "scores": []
-      },
-      "lastCapture": {
-        "forecastStatus": "stale-or-missing",
-        "latestUsableMonth": "2026-09",
-        "recordedAt": "2026-11-30T20:17:33Z",
-        "rowsSha256": "23e7c88f771cc5a61ea592ee4ed1453d598ca6d67ac0a7d712587fff105152d4",
-        "sourceManifestSha256": "08428d1a80e74586e07b229dac922cb9d886cf6609230950ffc1f7dd1fbd1e3f",
-        "sourceRetrievedAt": "2026-11-30T20:17:30.384Z"
-      }
-    },
-    "DEL-BLR": {
-      "captureCount": 3,
-      "comparison": {
-        "count": 0,
-        "mae": {
-          "last-observed": null,
-          "last-year": null,
-          "seasonal-auto-ets": null,
-          "selectedPolicy": null,
-          "ses-optimized": null
-        },
-        "pending": 0,
-        "scores": []
-      },
-      "lastCapture": {
-        "forecastStatus": "too-close-to-target",
-        "latestUsableMonth": "2026-10",
-        "recordedAt": "2026-11-30T20:17:46Z",
-        "rowsSha256": "6de37b5738b3335234bc46f87cd9f55fa6df6737d92625c82bdb9b8383366e72",
-        "sourceManifestSha256": "6d8c3302a56f2796932debebdeee91c040c197a482ce2f5cfd3fce9dddbd245b",
-        "sourceRetrievedAt": "2026-11-30T20:17:43.704Z"
-      }
-    },
-    "DEL-BOM": {
       "captureCount": 4,
       "comparison": {
         "count": 0,
@@ -97,15 +51,61 @@
       },
       "lastCapture": {
         "forecastStatus": "stale-or-missing",
-        "latestUsableMonth": "2026-09",
-        "recordedAt": "2026-11-30T20:17:36Z",
-        "rowsSha256": "d99d64cf5147c23d102187b8353c087e56745f946d21065e074d8cb34e222e79",
-        "sourceManifestSha256": "08428d1a80e74586e07b229dac922cb9d886cf6609230950ffc1f7dd1fbd1e3f",
-        "sourceRetrievedAt": "2026-11-30T20:17:33.840Z"
+        "latestUsableMonth": "2026-10",
+        "recordedAt": "2026-12-15T03:42:05Z",
+        "rowsSha256": "53d86ac81cd16c2ff3fe047881b9d48d570ceae5e670d32f5fe3064aca9c44a5",
+        "sourceManifestSha256": "ee5c345327c10b369c48e9d1813ef709840318d6b8b3705760627b5ae0c74aa9",
+        "sourceRetrievedAt": "2026-12-15T03:42:03.291Z"
+      }
+    },
+    "DEL-BLR": {
+      "captureCount": 4,
+      "comparison": {
+        "count": 0,
+        "mae": {
+          "last-observed": null,
+          "last-year": null,
+          "seasonal-auto-ets": null,
+          "selectedPolicy": null,
+          "ses-optimized": null
+        },
+        "pending": 0,
+        "scores": []
+      },
+      "lastCapture": {
+        "forecastStatus": "stale-or-missing",
+        "latestUsableMonth": "2026-10",
+        "recordedAt": "2026-12-15T03:42:15Z",
+        "rowsSha256": "6de37b5738b3335234bc46f87cd9f55fa6df6737d92625c82bdb9b8383366e72",
+        "sourceManifestSha256": "ee5c345327c10b369c48e9d1813ef709840318d6b8b3705760627b5ae0c74aa9",
+        "sourceRetrievedAt": "2026-12-15T03:42:14.041Z"
+      }
+    },
+    "DEL-BOM": {
+      "captureCount": 5,
+      "comparison": {
+        "count": 0,
+        "mae": {
+          "last-observed": null,
+          "last-year": null,
+          "seasonal-auto-ets": null,
+          "selectedPolicy": null,
+          "ses-optimized": null
+        },
+        "pending": 0,
+        "scores": []
+      },
+      "lastCapture": {
+        "forecastStatus": "stale-or-missing",
+        "latestUsableMonth": "2026-10",
+        "recordedAt": "2026-12-15T03:42:08Z",
+        "rowsSha256": "93dd91b20fe581f9f1b4ced7735338a1138e36379df20f7942dbb1bd5dfa282b",
+        "sourceManifestSha256": "ee5c345327c10b369c48e9d1813ef709840318d6b8b3705760627b5ae0c74aa9",
+        "sourceRetrievedAt": "2026-12-15T03:42:05.767Z"
       }
     },
     "DEL-PNQ": {
-      "captureCount": 3,
+      "captureCount": 4,
       "comparison": {
         "count": 0,
         "mae": {
@@ -120,15 +120,15 @@
       },
       "lastCapture": {
         "forecastStatus": "stale-or-missing",
-        "latestUsableMonth": "2026-09",
-        "recordedAt": "2026-11-30T20:17:39Z",
-        "rowsSha256": "69f97c1446d301c674cf67ed91555123dc5fefd7c9d3bc6fc287ad91a1275c1f",
-        "sourceManifestSha256": "08428d1a80e74586e07b229dac922cb9d886cf6609230950ffc1f7dd1fbd1e3f",
-        "sourceRetrievedAt": "2026-11-30T20:17:36.995Z"
+        "latestUsableMonth": "2026-10",
+        "recordedAt": "2026-12-15T03:42:09Z",
+        "rowsSha256": "2bb46126c35bd7b9f26b2da3bbd7ddd28f21fdaa5a5c6dc12af230415747d693",
+        "sourceManifestSha256": "ee5c345327c10b369c48e9d1813ef709840318d6b8b3705760627b5ae0c74aa9",
+        "sourceRetrievedAt": "2026-12-15T03:42:08.163Z"
       }
     },
     "PNQ-DEL": {
-      "captureCount": 3,
+      "captureCount": 4,
       "comparison": {
         "count": 0,
         "mae": {
@@ -143,11 +143,11 @@
       },
       "lastCapture": {
         "forecastStatus": "stale-or-missing",
-        "latestUsableMonth": "2026-09",
-        "recordedAt": "2026-11-30T20:17:41Z",
-        "rowsSha256": "57194fb356665b14efc70fd33508b0025a13d4f33258f95260fc7dfcfe2ed3da",
-        "sourceManifestSha256": "08428d1a80e74586e07b229dac922cb9d886cf6609230950ffc1f7dd1fbd1e3f",
-        "sourceRetrievedAt": "2026-11-30T20:17:39.385Z"
+        "latestUsableMonth": "2026-10",
+        "recordedAt": "2026-12-15T03:42:11Z",
+        "rowsSha256": "ceba87af9e1a895ea42af70b5a413c28d7e4ed3893fd060748a34fcde0fcbbc8",
+        "sourceManifestSha256": "ee5c345327c10b369c48e9d1813ef709840318d6b8b3705760627b5ae0c74aa9",
+        "sourceRetrievedAt": "2026-12-15T03:42:09.916Z"
       }
     }
   },
